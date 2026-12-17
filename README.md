@@ -7,6 +7,8 @@
 - **Contact:** [Get in touch](/contact)
 - **Projects:** [github.com/daniel-miller](https://github.com/daniel-miller)
 - **Articles:** [medium.com/@daniel-miller](https://medium.com/@daniel-miller)
+- **Career:** [linkedin.com/in/danielmiller41](https://www.linkedin.com/in/danielmiller41/)
+- **Chess:** [chess.com/member/ribcage](https://www.chess.com/member/ribcage)
 
 > I design, modernize, and support database-driven business software for training, compliance, workforce, and operations teams.
 
