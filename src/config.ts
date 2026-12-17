@@ -1,0 +1,22 @@
+export const SITE = {
+  website: "https://danielmiller.ca/",
+  author: "Daniel Miller",
+  profile: "https://danielmiller.ca/",
+  desc: "Software developer and writer. I design, modernize, and support database-driven business software.",
+  title: "Daniel Miller | Software Developer & Writer",
+  lightAndDarkMode: true,
+  postPerIndex: 4,
+  postPerPage: 4,
+  scheduledPostMargin: 15 * 60 * 1000,
+  showArchives: true,
+  showBackButton: true,
+  editPost: {
+    enabled: false,
+    text: "Edit page",
+    url: "https://github.com/daniel-miller/portfolio/edit/main/",
+  },
+  dynamicOgImage: true,
+  dir: "ltr",
+  lang: "en",
+  timezone: "America/Denver",
+} as const;
