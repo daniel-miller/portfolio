@@ -1,4 +1,4 @@
-# Software Developer & Writer
+# Software Developer & Creative Writer
 
 > Creative and technical writing, platform architecture, software design and implementation, database wrangling, and clear-eyed AI adoption
 
