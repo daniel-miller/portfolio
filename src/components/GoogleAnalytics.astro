@@ -1,0 +1,26 @@
+---
+// The gtag snippet lives in its own component so that its script is not
+// nested inside a JSX expression, where Prettier reads the braces in the
+// function body as template expressions and fails to parse the layout.
+//
+// gtag.js reads each dataLayer entry as an Arguments object, so the
+// snippet must push `arguments` itself: a rest-parameter array would
+// stop analytics from recording anything.
+type Props = { id: string };
+
+const { id } = Astro.props;
+---
+
+<script
+  is:inline
+  async
+  src={`https://www.googletagmanager.com/gtag/js?id=${id}`}></script>
+<script is:inline define:vars={{ GA_ID: id }}>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    // eslint-disable-next-line prefer-rest-params
+    dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+  gtag("config", GA_ID);
+</script>
