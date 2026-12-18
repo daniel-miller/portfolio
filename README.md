@@ -5,6 +5,7 @@
 - **Location:** Calgary, Alberta, Canada
 - **Industry:** IT Services and IT Consulting
 - **Contact:** [Get in touch](/contact)
+- **Company:** [openscorm.com](https://www.openscorm.com)
 - **Projects:** [github.com/daniel-miller](https://github.com/daniel-miller)
 - **Articles:** [medium.com/@daniel-miller](https://medium.com/@daniel-miller)
 - **Career:** [linkedin.com/in/danielmiller41](https://www.linkedin.com/in/danielmiller41/)
@@ -92,29 +93,39 @@ Agents are most valuable when paired with domain expertise and a human who knows
 
 ## Selected Engagements
 
-### Learning System Developer and Integrator - Keyera
+### Co-founder & CTO - OpenSCORM
 
-_Calgary, Alberta · (May 2025 - present)_
+_Calgary, Alberta · (Mar 2026 - present)_
 
-Develop and integrate the enterprise learning management system to support workforce training, compliance, and professional development across Keyera's energy operations. Build custom integrations between the LMS and upstream HR, identity, and operational systems, automate course assignment and reporting workflows, and partner with subject matter experts to translate technical and regulatory training requirements into reliable, auditable digital learning experiences.
+Co-founded OpenSCORM, an open-source SCORM content delivery platform for compliance and workplace training. It is built for teams that need to host and track SCORM courses without an LMS migration, with flat-rate pricing instead of per-registration fees. Own architecture and engineering: the .NET API, the React SPA, PostgreSQL, Stripe billing, and the delivery pipeline. The platform serves more than 9,700 users, 28,000 enrolments, and 400 courses.
 
-### Platform Architect - InSite Information Systems
+### Training and Development Consultant - Keyera
 
-_Vancouver, British Columbia · (Jan 2000 - present)_
+_Calgary, Alberta · (Apr 2025 - present)_
 
-Architected and led development of the Shift iQ platform from 2000 onward. Continue to provide architectural and development support. Shift iQ is a cloud-based learning and credential management system used by training providers, regulators, and industry associations across Canada.
+Contract role, placed and employed through S.i. Systems. Develop and integrate the enterprise learning management system to support workforce training, compliance, and professional development across Keyera's energy operations. Build custom integrations between the LMS and upstream HR, identity, and operational systems, automate course assignment and reporting workflows, and partner with subject matter experts to translate technical and regulatory training requirements into reliable, auditable digital learning experiences.
 
-**Formal roles:** Platform Architect · Lead Software Developer · Database Administrator · Chief Technology Officer · Managing Partner
+### Platform Architect - Shift iQ
 
-### Founder and Managing Partner - Miller Databases
+_Calgary, Alberta · (Jan 2018 - Mar 2025)_
 
-_Calgary, Alberta · (May 1998 - present)_
+Architected and led development of the Shift iQ platform, a cloud-based learning and credential management system used by training providers, regulators, and industry associations across Canada.
 
-Launched the firm in 1998. It grew into the largest and most successful custom software development services firm in northern British Columbia. Under my business leadership and technical direction, the company completed hundreds of assignments for customers across Canada and the United States, including IEEE, LG, Fox Media, Talisman Energy, Disney, Deloitte, ABC News, and Sierra Wireless.
+**Formal roles:** Platform Architect · Lead Software Developer · Database Administrator
 
-In 2005 I relocated to Calgary and restructured the business to focus on the development, management, and support of cloud-based management information systems - and to improve quality of service to a small, carefully selected clientele. That focus has driven a very successful small-business strategy ever since.
+### Information Technology Consultant - Miller Databases
+
+_Calgary, Alberta · (Feb 2006 - Dec 2017)_
+
+In 2005 I relocated to Calgary and restructured my business to focus on the development, management, and support of cloud-based management information systems - and to improve quality of service to a small, carefully selected clientele. That focus drove a very successful small-business strategy for more than a decade.
 
 Over the years I have filled a variety of formal and informal roles, internally within the company as well as externally while on contract to clients. These roles have included: Chief Technology Officer · Platform Architect · Full-Stack Software Developer · Database Administrator · Software Project Manager · Business and Systems Analyst · Systems Integrator and Trainer
+
+### Founder and Managing Partner - Agile IT
+
+_Prince George, British Columbia · (May 1998 - Jan 2006)_
+
+Launched the firm in 1998. It grew into the largest and most successful custom software development services firm in northern British Columbia. Under my business leadership and technical direction, the company completed hundreds of assignments for customers across Canada and the United States, including IEEE, LG, Fox Media, Talisman Energy, Disney, Deloitte, ABC News, and Sierra Wireless.
 
 ### Instructor and Research Assistant - University of Northern British Columbia
 
@@ -202,14 +213,16 @@ Cochrane Humane Society · Nestlé · Prince George Music and Dance Festival
 
 ## Education
 
-**Bachelor of Science (B.Sc.), Computer Science** - University of Northern British Columbia (May 1998)
+**Bachelor of Science (B.Sc.), Computer Science** - University of Northern British Columbia (1995 - May 1998)
 Coursework included software engineering, compiler design, management information systems, database systems, operating systems, computer architecture, distributed systems. Cumulative GPA: 4.0.
+
+**Mathematics and Computer Science** - Simon Fraser University (1994 - 1995)
 
 ---
 
 ## Selected Skills
 
-.NET · .NET Framework · Agile Software Development · API Design and Implementation · ASP.NET Core · ASP.NET MVC · ASP.NET Web Forms · Business Intelligence · C# · CI/CD Automation · CSS · Database Design · Git · HTML · IIS · JavaScript · Microsoft Office · Microsoft SQL Server · MySQL · Oracle · Platform Architecture · Requirements Analysis · Software Development · Software Project Management · SQL · SQL Server · Systems Integration · Technical Writing · TypeScript · Visual Studio · VS Code · XML · xUnit
+.NET · .NET Framework · ADO.NET · Agile Software Development · API Design and Implementation · ASP.NET Core · ASP.NET MVC · ASP.NET Web Forms · Business Intelligence · C# · CI/CD Automation · CSS · Database Design · Git · HTML · IIS · JavaScript · Microsoft Office · Microsoft SQL Server · MySQL · Oracle · Platform Architecture · Requirements Analysis · SCORM · Software Development · Software Project Management · SQL · SQL Server · Systems Integration · Technical Writing · TypeScript · Visual Basic · Visual Studio · VS Code · XML · xUnit
 
 ---
 
@@ -253,7 +266,7 @@ Earlier training includes coursework in data visualization with R, Entity Framew
 
 ## Volunteering
 
-- **Database Developer and Administrator** - Prince George and District Music Festival (Sep 2008 - present) · Arts and culture
+- **SQL Database Administrator** - Prince George and District Music Festival (Sep 2008 - present) · Arts and culture
 
 - **Assistant Instructor** - Muller Windsports (Mar 2009 - present) · Education
 
