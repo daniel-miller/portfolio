@@ -230,7 +230,7 @@ Coursework included software engineering, compiler design, management informatio
 
 ### Microsoft
 
-- Microsoft Certified — MCP, MCAD, MCTS, MCPD
+- Microsoft Certified - MCP, MCAD, MCTS, MCPD
 
 ### Continuing Professional Education
 
