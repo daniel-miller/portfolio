@@ -1,6 +1,7 @@
 import IconBrandX from "@/assets/icons/IconBrandX.svg";
 import IconFacebook from "@/assets/icons/IconFacebook.svg";
 import IconGitHub from "@/assets/icons/IconGitHub.svg";
+import IconLinkedin from "@/assets/icons/IconLinkedin.svg";
 import IconBook from "@/assets/icons/IconBook.svg";
 import IconMail from "@/assets/icons/IconMail.svg";
 import IconPinterest from "@/assets/icons/IconPinterest.svg";
@@ -28,6 +29,12 @@ export const SOCIALS: Social[] = [
     href: "https://medium.com/@daniel-miller",
     linkTitle: `${SITE.title} | Articles on Medium.com`,
     icon: IconBook,
+  },
+  {
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/in/danielmiller41/",
+    linkTitle: `${SITE.title} | Career on LinkedIn`,
+    icon: IconLinkedin,
   },
   {
     name: "Contact",
