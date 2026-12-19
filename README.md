@@ -285,4 +285,4 @@ Earlier training includes coursework in data visualization with R, Entity Framew
 
 Code in this repository is licensed under the [MIT License](LICENSE).
 
-Content (prose, biography, engagement summaries, and other written material) is © 2026 Daniel Miller. All rights reserved.
+Content (articles, biography, engagement summaries, images, and other written or visual material) is © 2026 Daniel Miller or its respective owners. All rights reserved.
